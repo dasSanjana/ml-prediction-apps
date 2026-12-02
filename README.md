@@ -6,7 +6,7 @@ An end-to-end Machine Learning web application that predicts whether a student w
 ---
 
 ## 🚀 Live Demo
-🔗 **[https://student-pass-fail-app-bc8ktoz9asra2wht2vyawb.streamlit.app/]
+🔗 [https://student-pass-fail-app-bc8ktoz9asra2wht2vyawb.streamlit.app/]
 
 ---
 
