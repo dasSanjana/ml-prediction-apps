@@ -36,7 +36,7 @@ loan_amt = st.number_input(
 if st.button("Predict Result"):
 
     input_data = pd.DataFrame({
-        'Study_Hours': [income],
+        'Income': [income],
         'Credit_Score': [credits],
         'Loan_Amount': [loan_amt]
     })
