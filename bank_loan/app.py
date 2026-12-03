@@ -29,7 +29,7 @@ loan_amt = st.number_input(
     "Loan Amount",
     min_value=0.0,
     max_value=3000000.0,
-    value=15000000.0
+    value=1500000.0
 )
 
 # Prediction button
