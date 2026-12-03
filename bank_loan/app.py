@@ -3,7 +3,7 @@ import pandas as pd
 import joblib
 
 # Load the saved ML model
-model = joblib.load('bank_loan_model.pkl')
+model = joblib.load('bank_loan/bank_loan_model.pkl')
 
 # Application title
 st.title("Bank Loan Prediction")
