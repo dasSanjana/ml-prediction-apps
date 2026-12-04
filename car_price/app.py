@@ -28,8 +28,8 @@ kilometers = st.number_input(
 mileage = st.number_input(
     "Mileage",
     min_value=0.0,
-    max_value=3000000.0,
-    value=15000000.0
+    max_value=30.0,
+    value=15.0
 )
 
 # Prediction button
