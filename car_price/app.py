@@ -42,7 +42,6 @@ if st.button("Predict Result"):
     })
 
     prediction = model.predict(input_data)[0]
-    probability = model.predict_proba(input_data)[0]
 
     st.success(f"Estimated Value: ₹{prediction:,.2f}")
 
