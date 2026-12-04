@@ -1,6 +1,6 @@
 # Machine Learning Prediction Apps
 
-A multi-model Machine Learning web application repository featuring  independent classification pipelines built with Scikit-Learn and deployed separately on Streamlit Community Cloud[cite: 1, 2].
+A multi-model Machine Learning web application repository featuring  independent classification pipelines built with Scikit-Learn and deployed separately on Streamlit Community Cloud.
 
 ---
 
@@ -18,9 +18,9 @@ A multi-model Machine Learning web application repository featuring  independent
 
 * **Language:** Python 3.9+
 * **Machine Learning:** Scikit-Learn (`LogisticRegression`, `StandardScaler`, `Pipeline`,`LinearRegression`)
-* **Data Manipulation:** Pandas[cite: 1]
-* **Model Serialization:** Joblib[cite: 1]
-* **Web Framework & Deployment:** Streamlit, Streamlit Community Cloud[cite: 1]
+* **Data Manipulation:** Pandas
+* **Model Serialization:** Joblib
+* **Web Framework & Deployment:** Streamlit, Streamlit Community Cloud
 
 ---
 
