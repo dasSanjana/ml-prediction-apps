@@ -45,7 +45,4 @@ if st.button("Predict Result"):
 
     st.success(f"Estimated Value: ₹{prediction:,.2f}")
 
-    st.write(
-        "Estimated probability of passing:",
-        f"{probability[1] * 100:.2f}%"
-    )
+   
