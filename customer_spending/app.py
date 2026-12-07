@@ -38,8 +38,3 @@ if st.button("Predict Customer's Spending Category"):
     probability = model.predict_proba(input_data)[0]
 
     st.success(f"Predicted Spending Category: {prediction}")
-
-    st.subheader("Prediction Probabilities")
-
-    for category, probability in zip(model.classes_, probability):
-        st.write(f"{category}: {probability * 100:.2f}%")
