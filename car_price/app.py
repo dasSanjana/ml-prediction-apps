@@ -43,6 +43,6 @@ if st.button("Predict Result"):
 
     prediction = model.predict(input_data)[0]
 
-    st.success(f"Estimated Car Price: ₹{prediction:,.2f}")
+    st.success(f"Estimated Car Price(In Lakhs): ₹{prediction:,.2f}")
 
    
