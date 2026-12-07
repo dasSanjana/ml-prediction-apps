@@ -13,14 +13,14 @@ st.write("Enter the required details below:")
 # Get inputs from the user
 income = st.number_input(
     "Annual Income",
-    min_value=0.0,
+    min_value=1.0,
     max_value=100.0,
     value=20.0
 )
 
 score = st.number_input(
-    "Kilometers Driven",
-    min_value=0.0,
+    "Spending Score",
+    min_value=1.0,
     max_value=82.0,
     value=45.0
 )
