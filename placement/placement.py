@@ -45,6 +45,6 @@ if st.button("Predict Placement"):
     result = "Placed" if prediction == 1 else "Not Placed"
     probability = model.predict_proba(input_data)[0]
 
-    st.success(f"The student is to be:- {result}")
+    st.success(f"Placement Status:- {result}")
 
     
