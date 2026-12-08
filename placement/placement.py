@@ -3,7 +3,7 @@ import pandas as pd
 import joblib
 
 # Load the saved ML model
-model = joblib.load('placement_model.pkl')
+model = joblib.load('placement/placement_model.pkl')
 
 # Application title
 st.title("Student Placement Predictor")
